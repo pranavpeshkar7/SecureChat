@@ -1,0 +1,34 @@
+secure-chat/
+│── venv/                    (virtual environment)
+
+│── index.php                (login page)
+│── signup.php               (register page)
+│── dashboard.php            (list of users/chats)
+│── chat.php                 (chat window)
+│── logout.php
+
+│── css/
+│    └── style.css
+
+│── js/
+│    └── script.js
+
+│── php/
+│    ├── db.php
+│    ├── login_process.php
+│    ├── signup_process.php
+│    ├── fetch_users.php
+│    ├── fetch_messages.php
+│    ├── send_message.php
+|    ├── switch_users.php
+
+│── python/
+│    ├── generate_keys.py
+│    ├── rsa_encrypt.py
+│    ├── rsa_decrypt.py
+│    ├── aes_encrypt.py
+│    ├── aes_decrypt.py
+
+│── uploads/                 (optional)
+
+│── database.sql
